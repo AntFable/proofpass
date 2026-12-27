@@ -1,4 +1,4 @@
-# Private source-preparation audit
+# Initial source preparation audit
 
 Baseline: original private source-only ZIP SHA-256 `564caee120ef2025c5e8330b18f234f67179f07c6687d8150ec528b890d36545`. The reviewed working copy excludes original Git history, remotes, author metadata, installed software and generated outputs. The 12 runtime/host/original graphics entry files were byte-compared unchanged; the build script adds a dependency-presence guard; the synthetic browser test module import was corrected for the documented repository-root local server.
 
@@ -10,8 +10,8 @@ Findings:
 
 Independent reproducibility: hydrated all 205 assets using the verified cached upstream tarballs; `python scripts/prepare-vendor.py --verify-only` passed; `node --test tests/*.test.mjs` returned **39/39**. The browser smoke entry is now correctly relative to the repository root; fresh browser verification failed to reach the temporary loopback server in this environment, so do not count it as rerun. No public publication, upload, repository changes, public licence grant or external contact occurred.
 
-Remaining release gates: owner confirms copyright/permission and exact application licence; review third-party binary obligations, native signing, independent browser/Windows QA, contribution maintainership and publication permission. See LICENCE-DECISION.md and RELEASE-CHECKLIST.md.
+At the time of this initial audit the source licence and visibility were still pending. Remaining binary-release gates include third-party obligations, native signing and browser/Windows QA. See LICENCE-DECISION.md and RELEASE-CHECKLIST.md.
 
 ## MIT source candidate follow-up (27 December 2026)
 
-The owner has selected MIT for original code and associated software documentation, copyright (c) 2026 Anthony Douglas. The historical audit above describes the earlier unlicensed preparation; the current candidate supersedes that licence status only. Original runtime, native code, tests, graphics, fonts, fixtures, dependency lock and build script are unchanged from the audited preparation ZIP SHA-256 `e07dc0c1985094830cb9db75e8904c12f79e323671a1cd3dd70b8aca2b95c7e9`. Third-party terms and separate original artwork/non-code asset rights are retained. No public visibility, external contact, or binary release is authorised.
+The owner has selected MIT for original code and associated software documentation, copyright (c) 2026 Anthony Douglas. The historical audit above describes the earlier unlicensed preparation; the current candidate supersedes that licence status only. Original runtime, native code, tests, graphics, fonts, fixtures, dependency lock and build script are unchanged from the audited preparation ZIP SHA-256 `e07dc0c1985094830cb9db75e8904c12f79e323671a1cd3dd70b8aca2b95c7e9`. Third-party terms and separate original artwork/non-code asset rights are retained. The owner subsequently approved public source visibility. No compiled binary release is included.

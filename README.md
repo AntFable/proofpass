@@ -1,6 +1,6 @@
 # ProofPass
 
-**Private source-release candidate.** Original ProofPass code is MIT-licensed. The owner has approved the licence; making this repository publicly visible is a separate decision. The repository and its contents have not been publicly released.
+**Early source release.** ProofPass is MIT-licensed software for local evidence review. The source and tests are available for contributors; a distributable Windows binary is not yet provided.
 
 ProofPass is an offline evidence-reading workbench for people who need to compare a draft report with its supporting documents. Load the draft and sources, find matching passages and figures, review each claim, record your judgement and export a transparent audit. An exact match is not proof that the claim is true.
 
@@ -35,7 +35,7 @@ python scripts/prepare-vendor.py --verify-only
 .\Build-Windows.ps1 -SdkPackage C:\path\microsoft.web.webview2.1.0.4402.50.nupkg -NuGetExe C:\path\nuget.exe -OutputDirectory C:\path\new-proofpass-build
 ```
 
-The script verifies the SDK archive SHA-256, SDK signatures, compiler/NuGet/loader Microsoft signatures and compiles the native x64 host in a new directory. The host is locally compiled and unsigned; do not bypass operating-system trust warnings. The native code is unchanged from the prior local-tested release; packaging here is source-only and must be revalidated on Windows. See `RELEASE-CHECKLIST.md` before distribution. The private source tree does not contain a portable executable or SDK binaries. Do not redistribute hydrated third-party vendor assets without checking their terms, including standard font and WASM source obligations (see `THIRD-PARTY-NOTICES.md`).
+The script verifies the SDK archive SHA-256, SDK signatures, compiler/NuGet/loader Microsoft signatures and compiles the native x64 host in a new directory. The host is locally compiled and unsigned; do not bypass operating-system trust warnings. The native code is unchanged from the prior local-tested release; packaging here is source-only and must be revalidated on Windows. See `RELEASE-CHECKLIST.md` before distribution. The source tree does not contain a portable executable or SDK binaries. Do not redistribute hydrated third-party vendor assets without checking their terms, including standard font and WASM source obligations (see `THIRD-PARTY-NOTICES.md`).
 
 ## Privacy and limits
 
@@ -54,4 +54,4 @@ A saved project contains complete extracted draft/source text and human decision
 
 ## Licence and distribution
 
-Original ProofPass code and its associated software documentation are licensed under [MIT](LICENSE), copyright (c) 2026 Anthony Douglas. See [LICENCE-DECISION.md](LICENCE-DECISION.md) for scope: original branding artwork and separate non-code assets are not granted under MIT; third-party files retain their own terms (see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)). Public repository publication and a distributable Windows binary release remain separate approval gates.
+Original ProofPass code and its associated software documentation are licensed under [MIT](LICENSE), copyright (c) 2026 Anthony Douglas. See [LICENCE-DECISION.md](LICENCE-DECISION.md) for scope: original branding artwork and separate non-code assets are not granted under MIT; third-party files retain their own terms (see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)). This is a source-only release. A distributable Windows binary will require additional licence, signing and native acceptance checks.

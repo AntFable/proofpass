@@ -1,6 +1,6 @@
 # Application licence and scope
 
-The owner selected MIT for original ProofPass code on 27 December 2026. The root [LICENSE](LICENSE) contains the standard MIT licence, copyright (c) 2026 Anthony Douglas. The decision concerns software licensing, not a decision to publish this private source tree. Ownership and authority to license remain the owner's responsibility.
+The owner selected MIT for original ProofPass code on 27 December 2026. The root [LICENSE](LICENSE) contains the standard MIT licence, copyright (c) 2026 Anthony Douglas. The licence applies to the original software described below; the owner has approved the public source release.
 
 ## Covered original software
 
@@ -17,4 +17,4 @@ MIT permits reuse, modification, distribution and commercial use of covered soft
 
 ## Distribution boundary
 
-This is a private source candidate with third-party runtime dependencies omitted. Public repository visibility requires separate owner approval; public binary/vendor redistribution needs a separate obligations review, native signing and testing. A local licensed source release is not a claim of public availability or participation in an external open-source programme.
+This source release omits generated third-party runtime dependencies. Redistribution of binaries or hydrated vendor files needs separate obligations review, native signing and testing.

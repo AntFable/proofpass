@@ -12,4 +12,4 @@ The initial aim is a genuinely useful evidence workbench for public-interest, ed
 | P1 | Build and dependency integrity | Reproduce native source package in a clean Windows environment, versioned asset provenance, full dependency notices, signed binary release only after approval. |
 | P2 | Cross-platform usability | Evaluate native options and offline export with explicit data boundaries; avoid adding a cloud storage dependency. |
 
-First public release gate: MIT is selected for original code; confirm remaining ownership and asset rights; check third-party obligations; make clean tree public only after explicit approval; enable private vulnerability reporting and maintainership. Publish transparent issue descriptions, not artificial contribution activity or generated engagement. Accept meaningful external improvements rather than manufacturing commit volume.
+The next release priorities are independent regression review, accessibility, a reliable contribution process and private vulnerability reporting. Treat public source and distributable Windows binaries as separate release milestones.
