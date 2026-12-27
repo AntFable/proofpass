@@ -1,0 +1,25 @@
+# Local build and SDK outputs
+/build/
+/portable/
+/out/
+/sdk/
+*.exe
+*.dll
+*.nupkg
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+node_modules/
+*.log
+*.proofpass
+
+# Dependencies are hydrated from pinned official packages; keep out of source releases.
+/dist/vendor/
+/dist/proofpass-vendor-*/
+*.proofpass.json
+*.tgz
+*.zip
+*.sha256
+__pycache__/

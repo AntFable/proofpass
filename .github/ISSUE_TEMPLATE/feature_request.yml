@@ -1,0 +1,19 @@
+name: Improvement proposal
+description: Propose a concrete evidence-review improvement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem and proposed benefit
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Synthetic example and acceptance conditions
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Offline, privacy, accuracy and accessibility tradeoffs

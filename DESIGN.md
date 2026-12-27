@@ -1,0 +1,17 @@
+# ProofPass V3 — Source Lens
+
+An evidence-reading interface designed to keep a draft and its source passages in context. The product is an evidence-reading tool, not a settings screen. The audience arrives with a draft and a reference; they want to find the actual passage, decide what it supports, and move to the next claim.
+
+**World:** precise editorial copy desk, recast as a bright contemporary reading product. Cobalt #244ee9, ink #172b48, chalk #f6f8fd, paper #fff, lens #dce5ff, highlight #ffe080. Finding state remains green/amber/red/slate with text and explanation; cobalt is navigation/action, not verification. Original overlapping folio mark uses a connecting stroke rather than a verification tick. One visual signature: related passages highlight the genuine exact match; no fake screenshot or dashboard metrics.
+
+**Type:** self-hosted OFL DM Sans for the product, Lora for actual source/draft prose. Large first-run title (42px desktop, 32px phone), 24–27px claim title, 17px reading text, actual controls 14–16px. No small uppercase eyebrow taxonomy.
+
+**Flow:** First visit shows the two actions and an illustrated *fictional demonstration* using the actual sample snippets. Setup is a separate stage, with draft/source filenames or optional paste editors revealed as needed. Review is selected one claim at a time, not a three-pane dashboard: draft and source compare side by side on desktop and vertically on phone; a plain automatic result and source location, intentional human verdict and optional notes. All claims, search/filter, editing and adding claims remain available through an explicit index. Previous/next, source opening, and actual progress with a clear return path. Finish summary reports saved verdicts and pending or changed evidence, never a certification. Local-only state and export caution are retained.
+
+**Reference research:** [Hypothesis annotation walkthrough](https://web.hypothes.is/help/annotation-basics-in-the-hypothesis-web-app/) illustrates the context relationship of text and annotations; [Zotero PDF Reader](https://www.zotero.org/support/pdf_reader) illustrates return to source location; [Readwise Reader](https://docs.readwise.io/reader) illustrates editorial reading and notes. The interaction references inform source navigation only; no third-party screenshots or visuals are included.
+
+**Accessibility:** minimum 44px interactive controls, safe legends, visible keyboard focus, semantic buttons/dialogs, responsive 320/390, no colour-only decisions and no auto-persisting human judgement. Motion only transient feedback and user-triggered comparison, reduced motion handled. Data-local, no remote runtime assets or additional dependency.
+
+### V3.1 — evidence icon family
+
+Original 24-unit SVG geometry, open bracket / line relation motif for automatic textual matching, not an approval badge. Utility glyphs share 1.65–1.9 stroke, rounded caps and joins, consistent optical padding. Exact: parallel passage strokes; partial: offset passage strokes; missing: gap; human: pencil; uncompared: absent second passage. Every glyph is decorative with a visible text label; human verdict remains separate. The mark carries the cobalt bracket and warm annotated passage and reads cleanly at favicon size. Intake document art uses the same annotation colour and restrained page silhouettes, without decorative coloured tile surrounds. No remotely fetched icon or font, no change to the review mechanism.
